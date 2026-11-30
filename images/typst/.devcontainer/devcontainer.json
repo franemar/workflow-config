@@ -46,7 +46,9 @@
 	"customizations": {
 		"vscode": {
 		"extensions": [
-			"nefrob.vscode-just-syntax"
+			"nefrob.vscode-just-syntax",
+			"tamasfe.even-better-toml",
+			"myriad-dreamin.tinymist"
 		],
 		"settings": {
 			"terminal.integrated.defaultProfile.linux": "fish"
