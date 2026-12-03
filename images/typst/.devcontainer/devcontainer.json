@@ -55,5 +55,8 @@
 		}
 	},
 	"remoteUser": "vscode"
-	}
+	},
+	"mounts": [
+    "source=${localEnv:EXTRA_FOLDER_PATH},target=/mnt/extra,type=bind,readonly"
+  ]
 }
